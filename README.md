@@ -1,4 +1,4 @@
-# QA Portfolio: E-commerce Store
+# E-commerce QA
 
 Testing work on [Automation Exercise](https://automationexercise.com/), a public practice store with a documented API on the same domain.
 
