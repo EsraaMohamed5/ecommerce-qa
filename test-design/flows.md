@@ -565,6 +565,87 @@ Additional functionality:
 - Is a confirmation message displayed after submission?
 - Can users submit the form multiple times?
 
-## 8. Newsletter Subscription Flow
 
-Status: Not explored yet.
+# 8. Newsletter Subscription Flow
+
+## Objective
+
+Allow users to subscribe to receive website updates
+using their email address.
+
+## Preconditions
+
+- User can access the website.
+- Subscription section is available in the footer.
+
+## Main Flow
+
+1. User opens the website.
+2. User scrolls down to the footer.
+3. User locates the Subscription section.
+4. User enters a valid email address.
+5. User clicks the subscription submit button.
+6. System accepts the subscription submission.
+
+## Subscription Section – Observed Behavior
+
+- Subscription section is available in the footer.
+- An email input field is available.
+- A subscription submit button is available.
+- The following informational message is displayed:
+
+  "Get the most recent updates from
+  our site and be updated your self..."
+
+## Required Fields
+
+- Email
+
+## Alternative Flow – Invalid Email
+
+1. User enters an incorrectly formatted email address.
+2. User clicks the subscription submit button.
+3. System accepts the invalid email submission.
+
+## Alternative Flow – Empty Email
+
+1. User leaves the email field empty.
+2. User clicks the subscription submit button.
+3. System prevents the submission.
+
+## Alternative Flow – Duplicate Email
+
+1. User enters a previously submitted email address.
+2. User clicks the subscription submit button.
+3. System accepts the submission again.
+
+## Validation – Observed Behavior
+
+- Valid email addresses are accepted.
+- Invalid email formats are accepted.
+- Empty email submissions are prevented.
+- Repeated submissions using the same email
+  address are accepted.
+
+## Potential Issues
+
+- Insufficient email format validation.
+- Potential duplicate subscription records.
+
+## Potential Breakpoints
+
+- Valid email subscription fails.
+- Invalid email formats are accepted.
+- Duplicate subscription records are created.
+- Leading or trailing spaces are handled incorrectly.
+- Incorrect subscription feedback is displayed.
+
+## Open Questions
+
+- Is a confirmation message displayed?
+- Is a confirmation email sent to the subscriber?
+- Does the system trim whitespace from email addresses?
+- Is the submitted email successfully stored?
+- Does repeated subscription create duplicate records
+  or retain a single subscription record?
+- Is accepting repeated subscriptions intentional?
