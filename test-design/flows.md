@@ -106,8 +106,69 @@ Allow a new user to create an account on the website.
 
 ## 2. Login & Logout Flow
 
-Status: Not explored yet.
+## Objective
+Allow registered users to log in and log out of their accounts.
 
+## Preconditions
+
+- User has an existing account.
+- User can access the Homepage.
+
+## Main Flow – Login
+
+1. User opens the Homepage.
+2. User clicks Signup / Login.
+3. Login form is displayed on the same page as Signup.
+4. User enters the registered Email.
+5. User enters the Password.
+6. User clicks Login.
+7. System validates the credentials.
+8. System successfully logs in the user.
+9. User is redirected to the Homepage.
+10. Registered user's Name is displayed in the Header.
+11. Logout and Delete Account options are visible.
+
+## Alternative Flow – Invalid Credentials
+
+1. User opens the Signup / Login page.
+2. User enters an unregistered Email or incorrect Password.
+3. User clicks Login.
+4. System displays an error message indicating invalid credentials.
+
+## Main Flow – Logout
+
+1. Logged-in user clicks Logout.
+2. System logs out the user.
+3. User is redirected away from the authenticated session.
+4. User can access the Signup / Login page.
+5. User can log in again using registered credentials.
+
+## Observed Behavior
+
+- Login and Signup forms are displayed on the same page.
+- Login requires Email and Password.
+- Valid credentials allow successful login.
+- Invalid email or password displays an error message.
+- Registered user's Name is displayed in the Header.
+- Logout option is available.
+- Delete Account option is available.
+- User can log in again after logout.
+- After logout, clicking the browser Back button displays the previous account page.
+- Attempting a purchase after logout requires the user to sign in again.
+
+## Potential Breakpoints
+
+- Login with an unregistered email.
+- Login with an incorrect password.
+- Submitting empty login fields.
+- Logout does not properly end the session.
+- Logged-out users can access protected account pages.
+
+## Open Questions
+
+- Does refreshing the previous account page after logout require login?
+- Does the system prevent access to protected pages after logout?
+- Does Delete Account require confirmation?
 ## 3. Product Search Flow
 
 Status: Not explored yet.
