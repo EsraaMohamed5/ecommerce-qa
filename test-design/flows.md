@@ -212,7 +212,86 @@ Allow users to search for products from the Products page.
 
 ## 4. Product Page Flow
 
-Status: Not explored yet.
+
+# Product Listing & Product Details Flow
+
+## Objective
+
+Allow users to browse products, filter products,
+view product details, select quantities, and write reviews.
+
+## Preconditions
+
+- User can access the website.
+- Products are available on the website.
+
+## Main Flow
+
+1. User opens the Homepage.
+2. User navigates to the Products page.
+3. System displays the available products.
+4. User browses products or filters by Category or Brand.
+5. User selects a product.
+6. User clicks View Product.
+7. System displays the Product Details page.
+8. User views the product information.
+9. User can adjust the product quantity.
+
+## Product Listing Page – Observed Behavior
+
+- Products can be filtered by Category and Brand.
+- Search functionality is available.
+- A 50% Flash Sale promotion is displayed.
+- Each product card displays the product name and price.
+- Hovering over a product displays an overlay with
+  an Add to Cart button.
+- Each product card has a View Product option.
+
+## Product Details Page – Observed Behavior
+
+The following product information is displayed:
+
+- Product Name
+- Category
+- Availability
+- Condition
+- Brand
+- Price
+- Quantity field
+
+Users can adjust the product quantity.
+
+## Product Review
+
+The Product Details page contains a Write Your Review
+section with the following fields:
+
+- Name
+- Email
+- Review
+- Submit button
+
+## Potential Breakpoints
+
+- Category or Brand filters return incorrect products.
+- Product information is missing or incorrect.
+- Product price differs between the listing and details pages.
+- View Product opens incorrect product details.
+- Product quantity accepts zero or negative values.
+- Product quantity accepts invalid characters.
+- Advertised Flash Sale discount is not applied.
+- Review form accepts invalid or empty fields.
+- Review submission fails.
+
+## Open Questions
+
+- Is there a maximum allowed product quantity?
+- Can users enter zero or negative quantities?
+- Is the advertised 50% discount applied correctly?
+- Are all review fields required?
+- Is the review email format validated?
+- Can guests submit product reviews?
+- Is the submitted review displayed on the product page?
 
 ## 5. Cart Flow
 
