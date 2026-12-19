@@ -171,7 +171,44 @@ Allow registered users to log in and log out of their accounts.
 - Does Delete Account require confirmation?
 ## 3. Product Search Flow
 
-Status: Not explored yet.
+## Objective
+Allow users to search for products from the Products page.
+
+## Preconditions
+- User can access the website.
+- Products page is available.
+
+## Main Flow
+
+1. User opens the Homepage.
+2. User navigates to the Products page.
+3. Products page is displayed.
+4. User clicks the Search input field.
+5. User enters a product name or keyword.
+6. User clicks the Search icon to submit the query.
+7. System processes the search request.
+8. System displays the matching products.
+
+## Observed Behavior
+
+- Search functionality is available on the Products page.
+- Search requires clicking the Search icon to submit the query.
+- Search results do not appear automatically while typing.
+- Submitting an empty search displays all products.
+
+## Potential Breakpoints
+
+- Searching for a product that does not exist.
+- Searching using an incomplete product name.
+- Searching with special characters.
+- Search results do not match the entered keyword.
+- Search icon does not submit the query.
+
+## Open Questions
+
+- Does search support partial product names?
+- Does search ignore uppercase and lowercase differences?
+- What happens when no matching products are found?
 
 ## 4. Product Page Flow
 
