@@ -295,7 +295,73 @@ section with the following fields:
 
 ## 5. Cart Flow
 
-Status: Not explored yet.
+
+# 5. Shopping Cart Flow
+
+## Objective
+
+Allow users to review products added to the shopping cart,
+view product quantities and prices, remove products,
+and proceed to checkout.
+
+## Preconditions
+
+- User can access the website.
+- At least one product is available.
+
+## Main Flow
+
+1. User opens the Homepage.
+2. User navigates to the Products page.
+3. User selects a product.
+4. User adds the product to the cart.
+5. System adds the product successfully.
+6. User opens the Cart page.
+7. System displays the products added to the cart.
+8. User reviews product details, prices, and quantities.
+9. System calculates the total price.
+10. User clicks Proceed To Checkout.
+
+## Cart Page – Observed Behavior
+
+- Added products are displayed in separate rows.
+- Each product row displays:
+  - Product Description
+  - Product Price
+  - Quantity
+  - Total Price
+- A delete button is available for each product.
+- Users cannot modify product quantities directly
+  from the Cart page.
+- Total Price is calculated correctly
+  based on product price multiplied by quantity.
+- Proceed To Checkout button is available.
+
+## Cart Persistence
+
+- Guest users can add products without logging in.
+- Previously added products remain in the cart
+  after the user logs in.
+
+## Potential Breakpoints
+
+- Product cannot be added to the cart.
+- Incorrect product information is displayed.
+- Incorrect product price is displayed.
+- Total price is calculated incorrectly.
+- Product quantity is displayed incorrectly.
+- Delete button does not remove the selected product.
+- Cart does not update after removing a product.
+- Cart items disappear unexpectedly after login.
+- Checkout button does not work.
+
+## Open Questions
+
+- Can users increase or decrease quantity
+  from the Product Details page before adding to cart?
+- Does the cart display an appropriate empty state?
+- Does deleting the last product display an empty cart?
+- Are multiple products calculated correctly in the cart?
 
 ## 6. Checkout Flow
 
