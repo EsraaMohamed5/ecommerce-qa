@@ -479,9 +479,91 @@ The Pay and Confirm Order button is available.
 - Real payment transactions are out of scope.
 
 
-## 7. Contact Form Flow
+# 7. Contact Us Flow
 
-Status: Not explored yet.
+## Objective
+
+Allow users to contact the website support team
+by submitting a message and optionally attaching a file.
+
+## Preconditions
+
+- User can access the website.
+- Contact Us page is available.
+
+## Main Flow
+
+1. User opens the Homepage.
+2. User clicks Contact Us in the navigation bar.
+3. System displays the Contact Us form.
+4. User enters Name.
+5. User enters Email.
+6. User enters Subject.
+7. User enters Message.
+8. User can optionally upload a file.
+9. User clicks Submit.
+10. System processes the form submission.
+
+## Contact Us Page – Observed Behavior
+
+The form contains the following fields:
+
+- Name
+- Email
+- Subject
+- Message
+
+Additional functionality:
+
+- File Upload
+- Submit button
+
+## Required Fields
+
+- Email
+
+## Optional Fields
+
+- Name
+- Subject
+- Message
+- File Upload
+
+## Alternative Flow – Email-Only Submission
+
+1. User opens the Contact Us page.
+2. User enters an email address.
+3. User leaves all other fields empty.
+4. User clicks Submit.
+5. System accepts the form submission.
+
+## Form Validation – Observed Issue
+
+- Email is the only required field.
+- The form can be submitted without a Name.
+- The form can be submitted without a Subject.
+- The form can be submitted without a Message.
+- The system accepts submissions containing
+  only an email address.
+
+## Potential Breakpoints
+
+- Form accepts invalid email formats.
+- Form accepts submissions without message content.
+- File upload fails.
+- Unsupported file types are accepted.
+- File size limits are not enforced.
+- Form submission fails.
+- Duplicate submissions are accepted.
+
+## Open Questions
+
+- Is the email format validated correctly?
+- Is accepting an empty message intentional?
+- Which file types are supported?
+- Is there a maximum file upload size?
+- Is a confirmation message displayed after submission?
+- Can users submit the form multiple times?
 
 ## 8. Newsletter Subscription Flow
 
