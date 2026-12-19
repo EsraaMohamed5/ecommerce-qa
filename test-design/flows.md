@@ -363,9 +363,121 @@ and proceed to checkout.
 - Does deleting the last product display an empty cart?
 - Are multiple products calculated correctly in the cart?
 
-## 6. Checkout Flow
 
-Status: Not explored yet.
+# 6. Checkout & Payment Flow
+
+## Objective
+
+Allow users to review order details, provide payment
+information, confirm orders, and access invoices.
+
+## Preconditions
+
+- User can access the website.
+- At least one product is added to the cart.
+- User must be logged in to complete checkout.
+
+## Main Flow
+
+### Step 1: Checkout
+
+1. User opens the Cart page.
+2. User clicks Proceed To Checkout.
+3. System displays Address Details.
+4. User reviews the registered address information.
+5. User reviews the products included in the order.
+6. User can enter an optional order comment.
+7. User clicks Place Order.
+
+### Step 2: Payment
+
+8. System displays the Payment page.
+9. User enters Name on Card.
+10. User enters Card Number.
+11. User enters CVC.
+12. User enters Expiration Month.
+13. User enters Expiration Year.
+14. User clicks Pay and Confirm Order.
+
+### Step 3: Order Confirmation
+
+15. System displays the "Order Placed!" page.
+16. System displays the confirmation message:
+    "Congratulations! Your order has been confirmed!"
+17. Download Invoice and Continue buttons are available.
+
+## Checkout Page – Observed Behavior
+
+- Login is required to proceed to checkout.
+- Address information is retrieved from the registered
+  account details.
+- Address information cannot be edited directly
+  from the Checkout page.
+- Products added to the cart are displayed for review.
+- An optional comment field is available.
+- Place Order button is available.
+
+## Payment Page – Observed Behavior
+
+The payment form contains the following fields:
+
+- Name on Card
+- Card Number
+- CVC
+- Expiration Month
+- Expiration Year
+
+The Pay and Confirm Order button is available.
+
+## Payment Validation – Observed Issue
+
+- Name on Card accepts numeric input.
+- Card Number accepts alphabetic input.
+- CVC accepts alphabetic input.
+- Expiration Month accepts alphabetic input.
+- Expiration Year accepts alphabetic input.
+- The system accepts invalid payment information
+  and successfully confirms the order.
+- No validation error was displayed during the
+  tested invalid payment submission.
+
+## Order Confirmation – Observed Behavior
+
+- Order Placed confirmation page is displayed.
+- Order confirmation message is displayed.
+- Download Invoice button is available.
+- Continue button is available.
+
+## Potential Breakpoints
+
+- Guest users bypass checkout authentication.
+- Incorrect address information is displayed.
+- Order details do not match cart items.
+- Incorrect order total is displayed.
+- Invalid payment information is accepted.
+- Expired card details are accepted.
+- Required payment fields are not validated.
+- Duplicate orders are created.
+- Invoice download fails.
+- Continue button redirects incorrectly.
+
+## Open Questions
+
+- Can users update their shipping address elsewhere?
+- Are empty payment fields validated?
+- Are expired card details rejected?
+- Is duplicate order submission prevented?
+- Does the downloaded invoice contain correct order details?
+- Is the cart cleared after order confirmation?
+- Where does the Continue button redirect the user?
+- Is accepting invalid payment data intentional
+  for this practice website?
+
+## Testing Constraints
+
+- Only dummy payment information is used.
+- Real payment transactions are out of scope.
+
 
 ## 7. Contact Form Flow
 
