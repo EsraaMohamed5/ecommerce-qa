@@ -28,8 +28,8 @@ I am Esraa Mohamed, a QA engineer. This repository is the record of how I test: 
 
 | Week | Focus | Deliverable | Status |
 | --- | --- | --- | --- |
-| 1 | Fundamentals and risk | Risk map, test plan v0, flow inventory | in progress |
-| 2 | Test design | 30 test cases, 5 bug reports | planned |
+| 1 | Fundamentals and risk | Risk map, test plan v0, flow inventory | completed |
+| 2 | Test design | 30 test cases, 5 bug reports | in progress |
 | 3 | API testing | Postman collection, API bug reports | planned |
 | 4 | Automation structure | Selenium + TestNG framework, CI | planned |
 | 5 | API automation | API tests in CI, Playwright smoke test | planned |
